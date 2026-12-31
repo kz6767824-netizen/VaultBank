@@ -1,0 +1,2 @@
+1000 customers 10000 entries. Replay including verification 49 ms. Reverify 16 ms
+1000 customers 25000 entries. Replay including verification 114 ms. Reverify 40 ms

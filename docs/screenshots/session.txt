@@ -1,0 +1,490 @@
+========================================================================
+VAULTBANK  |  Virtual Banking Management System
+Educational simulation  /  Fictional data only
+Use /back or /cancel to leave a form.
+
+------------------------------------------------------------------------
+VAULTBANK  /  DEMO  /  In-memory simulation
+ 1 Dashboard       2 Customers       3 Accounts
+ 4 Deposit         5 Withdraw        6 Transfer
+ 7 History         8 Interest        9 Reports
+10 Analytics      11 Verify         12 Reset demo
+13 Help           14 Reverse         0 Exit
+Select > 
+Dashboard  /  All accounts and transactions
+-- Portfolio / all accounts --
+Metric                       Value           
+Customers                    25              
+Active / inactive customers  25 / 0          
+Total accounts               50              
+Active / frozen / closed     48 / 1 / 1      
+Savings / checking           25 / 25         
+Positive balances            PKR 367,661.06  
+Outstanding overdrafts           PKR 740.00  
+Net balances                 PKR 366,921.06  
+Transactions                 281             
+Ledger                       RECONCILED      
+-- Most recent --
+ID            Type      Amount        
+TXN-00000281  CLOSE     PKR 1,670.00  
+TXN-00000280  WITHDRAW  PKR 2,400.00  
+TXN-00000279  INTEREST     PKR 77.64  
+
+------------------------------------------------------------------------
+VAULTBANK  /  DEMO  /  In-memory simulation
+ 1 Dashboard       2 Customers       3 Accounts
+ 4 Deposit         5 Withdraw        6 Transfer
+ 7 History         8 Interest        9 Reports
+10 Analytics      11 Verify         12 Reset demo
+13 Help           14 Reverse         0 Exit
+Select > 
+Customers
+1 Register    2 List/search    3 Edit
+4 Deactivate  5 Reactivate > 
+ID or partial name (blank for all) > 
+ACTIVE / INACTIVE / blank > 
+-- Customer directory --
+Customer ID  Name                 City     Accounts  Status  
+CUS-000001   Fictional Member 1   Lahore   2         ACTIVE  
+CUS-000002   Fictional Member 2   Karachi  2         ACTIVE  
+CUS-000003   Fictional Member 3   Lahore   2         ACTIVE  
+CUS-000004   Fictional Member 4   Karachi  2         ACTIVE  
+CUS-000005   Fictional Member 5   Lahore   2         ACTIVE  
+CUS-000006   Fictional Member 6   Karachi  2         ACTIVE  
+CUS-000007   Fictional Member 7   Lahore   2         ACTIVE  
+CUS-000008   Fictional Member 8   Karachi  2         ACTIVE  
+CUS-000009   Fictional Member 9   Lahore   2         ACTIVE  
+CUS-000010   Fictional Member 10  Karachi  2         ACTIVE  
+CUS-000011   Fictional Member 11  Lahore   2         ACTIVE  
+CUS-000012   Fictional Member 12  Karachi  2         ACTIVE  
+CUS-000013   Fictional Member 13  Lahore   2         ACTIVE  
+CUS-000014   Fictional Member 14  Karachi  2         ACTIVE  
+CUS-000015   Fictional Member 15  Lahore   2         ACTIVE  
+CUS-000016   Fictional Member 16  Karachi  2         ACTIVE  
+CUS-000017   Fictional Member 17  Lahore   2         ACTIVE  
+CUS-000018   Fictional Member 18  Karachi  2         ACTIVE  
+CUS-000019   Fictional Member 19  Lahore   2         ACTIVE  
+CUS-000020   Fictional Member 20  Karachi  2         ACTIVE  
+CUS-000021   Fictional Member 21  Lahore   2         ACTIVE  
+CUS-000022   Fictional Member 22  Karachi  2         ACTIVE  
+CUS-000023   Fictional Member 23  Lahore   2         ACTIVE  
+CUS-000024   Fictional Member 24  Karachi  2         ACTIVE  
+CUS-000025   Fictional Member 25  Lahore   2         ACTIVE  
+Export txt / csv / html or Enter to return > 
+
+------------------------------------------------------------------------
+VAULTBANK  /  DEMO  /  In-memory simulation
+ 1 Dashboard       2 Customers       3 Accounts
+ 4 Deposit         5 Withdraw        6 Transfer
+ 7 History         8 Interest        9 Reports
+10 Analytics      11 Verify         12 Reset demo
+13 Help           14 Reverse         0 Exit
+Select > 
+Accounts
+1 Open     2 List/search   3 Freeze    4 Unfreeze
+5 Settle and close
+6 Enable overdraft         7 Disable overdraft > 
+Account ID or blank > 
+SAVINGS / CHECKING / blank > 
+ACTIVE / FROZEN / CLOSED / blank > 
+-- Account profile / ACC-000002 --
+Field                     Value                 
+Owner                     Fictional Member 1    
+Customer                  CUS-000001            
+Product                   CHECKING              
+Status                    ACTIVE                
+Opened UTC                2025-01-02T12:00:00Z  
+Balance                           PKR 2,270.00  
+Minimum permitted                     PKR 0.00  
+Overdraft option          Disabled              
+Available overdraft                   PKR 0.00  
+Cash withdrawal fee                  PKR 10.00  
+Cash available after fee          PKR 2,260.00  
+Annual interest           0 basis points        
+Export txt / csv / html or Enter to return > 
+
+------------------------------------------------------------------------
+VAULTBANK  /  DEMO  /  In-memory simulation
+ 1 Dashboard       2 Customers       3 Accounts
+ 4 Deposit         5 Withdraw        6 Transfer
+ 7 History         8 Interest        9 Reports
+10 Analytics      11 Verify         12 Reset demo
+13 Help           14 Reverse         0 Exit
+Select > 
+Account ID > 
+Amount PKR > 
+Preview / WITHDRAW
+Reference  ACC-000002
+-- WITHDRAW / TXN-00000282 --
+Field                     Value                  
+Amount                               PKR 100.00  
+Fee                                   PKR 10.00  
+Total deduction                      PKR 110.00  
+Account                   ACC-000002 / CHECKING  
+Customer                  CUS-000001             
+Name                      Fictional Member 1     
+Before                             PKR 2,270.00  
+Expected balance                   PKR 2,160.00  
+Cash available after fee           PKR 2,150.00  
+Commit this change? [yes/no] > 
+Committed
+-- Receipt / TXN-00000282 --
+Field        Value                 
+Posted       2026-12-31T05:39:15Z  
+Operation    WITHDRAW              
+Amount                 PKR 100.00  
+Fee                     PKR 10.00  
+Account      ACC-000002            
+Before               PKR 2,270.00  
+After                PKR 2,160.00  
+Description  WITHDRAW              
+Status       COMMITTED             
+-- Journal --
+Account     Debit       Credit      
+ACC-000002  PKR 110.00    PKR 0.00  
+Cash          PKR 0.00  PKR 100.00  
+FeeIncome     PKR 0.00   PKR 10.00  
+
+------------------------------------------------------------------------
+VAULTBANK  /  DEMO  /  In-memory simulation
+ 1 Dashboard       2 Customers       3 Accounts
+ 4 Deposit         5 Withdraw        6 Transfer
+ 7 History         8 Interest        9 Reports
+10 Analytics      11 Verify         12 Reset demo
+13 Help           14 Reverse         0 Exit
+Select > 
+Source ID > 
+Destination ID > 
+Amount PKR > 
+Preview / TRANSFER
+Reference  ACC-000001
+-- TRANSFER / TXN-00000283 --
+Field             Value                  
+Amount                       PKR 250.00  
+Fee                            PKR 0.00  
+Source            ACC-000001 / SAVINGS   
+Customer          CUS-000001             
+Name              Fictional Member 1     
+Before                    PKR 10,129.54  
+Expected balance           PKR 9,879.54  
+Destination       ACC-000002 / CHECKING  
+Customer          CUS-000001             
+Name              Fictional Member 1     
+Before                     PKR 2,160.00  
+Expected balance           PKR 2,410.00  
+Commit this change? [yes/no] > 
+Committed
+-- Receipt / TXN-00000283 --
+Field              Value                 
+Posted             2026-12-31T05:39:15Z  
+Operation          TRANSFER              
+Amount                       PKR 250.00  
+Fee                            PKR 0.00  
+Account            ACC-000001            
+Before                    PKR 10,129.54  
+After                      PKR 9,879.54  
+Destination        ACC-000002            
+Prior destination          PKR 2,160.00  
+Final destination          PKR 2,410.00  
+Description        TRANSFER              
+Status             COMMITTED             
+-- Journal --
+Account     Debit       Credit      
+ACC-000001  PKR 250.00    PKR 0.00  
+ACC-000002    PKR 0.00  PKR 250.00  
+
+------------------------------------------------------------------------
+VAULTBANK  /  DEMO  /  In-memory simulation
+ 1 Dashboard       2 Customers       3 Accounts
+ 4 Deposit         5 Withdraw        6 Transfer
+ 7 History         8 Interest        9 Reports
+10 Analytics      11 Verify         12 Reset demo
+13 Help           14 Reverse         0 Exit
+Select > 
+Original transfer ID > 
+Reason > 
+Preview / REVERSE
+Reference  TXN-00000283
+-- REVERSE / TXN-00000284 --
+Field             Value                  
+Amount                       PKR 250.00  
+Fee                            PKR 0.00  
+Reason            Wrong destination      
+Source            ACC-000002 / CHECKING  
+Customer          CUS-000001             
+Name              Fictional Member 1     
+Before                     PKR 2,410.00  
+Expected balance           PKR 2,160.00  
+Destination       ACC-000001 / SAVINGS   
+Customer          CUS-000001             
+Name              Fictional Member 1     
+Before                     PKR 9,879.54  
+Expected balance          PKR 10,129.54  
+Commit this change? [yes/no] > 
+Committed
+-- Receipt / TXN-00000284 --
+Field              Value                 
+Posted             2026-12-31T05:39:15Z  
+Operation          REVERSE               
+Amount                       PKR 250.00  
+Fee                            PKR 0.00  
+Account            ACC-000002            
+Before                     PKR 2,410.00  
+After                      PKR 2,160.00  
+Destination        ACC-000001            
+Prior destination          PKR 9,879.54  
+Final destination         PKR 10,129.54  
+Reference          TXN-00000283          
+Description        Wrong destination     
+Status             COMMITTED             
+-- Journal --
+Account     Debit       Credit      
+ACC-000002  PKR 250.00    PKR 0.00  
+ACC-000001    PKR 0.00  PKR 250.00  
+
+------------------------------------------------------------------------
+VAULTBANK  /  DEMO  /  In-memory simulation
+ 1 Dashboard       2 Customers       3 Accounts
+ 4 Deposit         5 Withdraw        6 Transfer
+ 7 History         8 Interest        9 Reports
+10 Analytics      11 Verify         12 Reset demo
+13 Help           14 Reverse         0 Exit
+Select > 
+Savings ID or * for batch > 
+Snapshot YYYY-MM > 
+Preview / INTEREST
+Reference  ACC-000001
+2025-04 | eligible credits: 1
+-- INTEREST / TXN-00000285 --
+Field             Value                 
+Amount                       PKR 50.65  
+Fee                           PKR 0.00  
+Account           ACC-000001 / SAVINGS  
+Customer          CUS-000001            
+Name              Fictional Member 1    
+Before                   PKR 10,129.54  
+Expected balance         PKR 10,180.19  
+Commit this change? [yes/no] > 
+Committed
+-- Receipt / TXN-00000285 --
+Field        Value                 
+Posted       2026-12-31T05:39:15Z  
+Operation    INTEREST              
+Amount                  PKR 50.65  
+Fee                      PKR 0.00  
+Account      ACC-000001            
+Before              PKR 10,129.54  
+After               PKR 10,180.19  
+Description  INTEREST              
+Period       2025-04               
+Status       COMMITTED             
+-- Journal --
+Account          Debit      Credit     
+InterestExpense  PKR 50.65   PKR 0.00  
+ACC-000001        PKR 0.00  PKR 50.65  
+
+------------------------------------------------------------------------
+VAULTBANK  /  DEMO  /  In-memory simulation
+ 1 Dashboard       2 Customers       3 Accounts
+ 4 Deposit         5 Withdraw        6 Transfer
+ 7 History         8 Interest        9 Reports
+10 Analytics      11 Verify         12 Reset demo
+13 Help           14 Reverse         0 Exit
+Select > 
+Savings ID or * for batch > 
+Snapshot YYYY-MM > 
+Error: No eligible savings account or duplicate period
+
+------------------------------------------------------------------------
+VAULTBANK  /  DEMO  /  In-memory simulation
+ 1 Dashboard       2 Customers       3 Accounts
+ 4 Deposit         5 Withdraw        6 Transfer
+ 7 History         8 Interest        9 Reports
+10 Analytics      11 Verify         12 Reset demo
+13 Help           14 Reverse         0 Exit
+Select > 
+Reports
+1 Statement       2 Customer      3 Receipt
+4 Monthly totals  5 Portfolio > 
+Account ID > 
+From YYYY-MM-DD or blank > 
+Through YYYY-MM-DD or blank > 
+-- Statement / ACC-000001 / SAVINGS / CUS-000001 / Fictional Member 1 --
+ID: -
+Posted: 2025-02-01
+Description: Opening
+Balance: PKR 10,377.13
+
+ID: TXN-00000129
+Posted: 2025-02-15T12:00:00Z
+Description: DEPOSIT
+Debit: PKR 0.00
+Credit: PKR 125.50
+Balance: PKR 10,502.63
+
+ID: TXN-00000178
+Posted: 2025-02-15T12:00:00Z
+Description: TRANSFER / ACC-000002
+Debit: PKR 300.00
+Credit: PKR 0.00
+Balance: PKR 10,202.63
+
+ID: TXN-00000179
+Posted: 2025-02-28T18:00:00Z
+Description: INTEREST / 2025-02
+Debit: PKR 0.00
+Credit: PKR 51.01
+Balance: PKR 10,253.64
+
+ID: TXN-00000205
+Posted: 2025-03-15T12:00:00Z
+Description: DEPOSIT
+Debit: PKR 0.00
+Credit: PKR 125.50
+Balance: PKR 10,379.14
+
+ID: TXN-00000254
+Posted: 2025-03-15T12:00:00Z
+Description: TRANSFER / ACC-000002
+Debit: PKR 300.00
+Credit: PKR 0.00
+Balance: PKR 10,079.14
+
+ID: TXN-00000255
+Posted: 2025-03-28T18:00:00Z
+Description: INTEREST / 2025-03
+Debit: PKR 0.00
+Credit: PKR 50.40
+Balance: PKR 10,129.54
+
+ID: TXN-00000283
+Posted: 2026-12-31T05:39:15Z
+Description: TRANSFER / ACC-000002
+Debit: PKR 250.00
+Credit: PKR 0.00
+Balance: PKR 9,879.54
+
+ID: TXN-00000284
+Posted: 2026-12-31T05:39:15Z
+Description: REVERSE / ACC-000002 / Wrong destination
+Debit: PKR 0.00
+Credit: PKR 250.00
+Balance: PKR 10,129.54
+Reference: TXN-00000283
+
+ID: TXN-00000285
+Posted: 2026-12-31T05:39:15Z
+Description: INTEREST / 2025-04
+Debit: PKR 0.00
+Credit: PKR 50.65
+Balance: PKR 10,180.19
+
+ID: -
+Posted: Latest
+Description: Closing
+Balance: PKR 10,180.19
+
+Export txt / csv / html or Enter to return > 
+Saved demo-exports\report-1\VaultBank.html
+
+------------------------------------------------------------------------
+VAULTBANK  /  DEMO  /  In-memory simulation
+ 1 Dashboard       2 Customers       3 Accounts
+ 4 Deposit         5 Withdraw        6 Transfer
+ 7 History         8 Interest        9 Reports
+10 Analytics      11 Verify         12 Reset demo
+13 Help           14 Reverse         0 Exit
+Select > 
+Reports
+1 Statement       2 Customer      3 Receipt
+4 Monthly totals  5 Portfolio > 
+Transaction ID > 
+-- Receipt / TXN-00000282 --
+Field        Value                 
+Posted       2026-12-31T05:39:15Z  
+Operation    WITHDRAW              
+Amount                 PKR 100.00  
+Fee                     PKR 10.00  
+Account      ACC-000002            
+Before               PKR 2,270.00  
+After                PKR 2,160.00  
+Description  WITHDRAW              
+Status       COMMITTED             
+-- Journal --
+Account     Debit       Credit      
+ACC-000002  PKR 110.00    PKR 0.00  
+Cash          PKR 0.00  PKR 100.00  
+FeeIncome     PKR 0.00   PKR 10.00  
+Export txt / csv / html or Enter to return > 
+Saved demo-exports\report-2\VaultBank.html
+
+------------------------------------------------------------------------
+VAULTBANK  /  DEMO  /  In-memory simulation
+ 1 Dashboard       2 Customers       3 Accounts
+ 4 Deposit         5 Withdraw        6 Transfer
+ 7 History         8 Interest        9 Reports
+10 Analytics      11 Verify         12 Reset demo
+13 Help           14 Reverse         0 Exit
+Select > 
+-- Ledger verification --
+Status      Entries  Accounts  
+RECONCILED  285      50        
+-- Posting checks --
+Control                 Result                 
+Debits and credits      Equal for each entry   
+Reconstructed balances  Match stored balances  
+Transaction IDs         Sequential             
+-- Account controls --
+Time                  Action  Account     
+2025-03-28T18:00:00Z  ENABLE  ACC-000048  
+2025-03-28T18:00:00Z  FREEZE  ACC-000049  
+2025-03-28T18:00:00Z  CLOSE   ACC-000050  
+Export txt / csv / html or Enter to return > 
+Saved demo-exports\report-3\VaultBank.html
+
+------------------------------------------------------------------------
+VAULTBANK  /  DEMO  /  In-memory simulation
+ 1 Dashboard       2 Customers       3 Accounts
+ 4 Deposit         5 Withdraw        6 Transfer
+ 7 History         8 Interest        9 Reports
+10 Analytics      11 Verify         12 Reset demo
+13 Help           14 Reverse         0 Exit
+Select > 
+Reset fictional demo? [yes/no] > 
+Demo reset
+
+------------------------------------------------------------------------
+VAULTBANK  /  DEMO  /  In-memory simulation
+ 1 Dashboard       2 Customers       3 Accounts
+ 4 Deposit         5 Withdraw        6 Transfer
+ 7 History         8 Interest        9 Reports
+10 Analytics      11 Verify         12 Reset demo
+13 Help           14 Reverse         0 Exit
+Select > 
+Dashboard  /  All accounts and transactions
+-- Portfolio / all accounts --
+Metric                       Value           
+Customers                    25              
+Active / inactive customers  25 / 0          
+Total accounts               50              
+Active / frozen / closed     48 / 1 / 1      
+Savings / checking           25 / 25         
+Positive balances            PKR 367,661.06  
+Outstanding overdrafts           PKR 740.00  
+Net balances                 PKR 366,921.06  
+Transactions                 281             
+Ledger                       RECONCILED      
+-- Most recent --
+ID            Type      Amount        
+TXN-00000281  CLOSE     PKR 1,670.00  
+TXN-00000280  WITHDRAW  PKR 2,400.00  
+TXN-00000279  INTEREST     PKR 77.64  
+
+------------------------------------------------------------------------
+VAULTBANK  /  DEMO  /  In-memory simulation
+ 1 Dashboard       2 Customers       3 Accounts
+ 4 Deposit         5 Withdraw        6 Transfer
+ 7 History         8 Interest        9 Reports
+10 Analytics      11 Verify         12 Reset demo
+13 Help           14 Reverse         0 Exit
+Select > 

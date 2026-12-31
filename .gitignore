@@ -1,0 +1,19 @@
+/build*/
+/dist/
+/.tools/
+/data/
+/practice/
+/My Records/
+/demo-exports/
+/shots/
+/.vs/
+*.obj
+*.exe
+*.pdb
+*.ilk
+*.user
+.env
+.env.*
+CMakeUserPresets.json
+build-brief.txt
+.DS_Store
